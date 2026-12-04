@@ -32,7 +32,6 @@
       "The color values are taken from [flatuicolors.com](http://flatuicolors.com). :art:"
     ]
   },
-  "dependencies": {},
   "devDependencies": {
     "mocha": "^2.3.3"
   },
@@ -48,7 +47,6 @@
     "cli.js",
     "index.js",
     "index.d.ts",
-    "package-lock.json",
     "bloggify.js",
     "bloggify.json",
     "bloggify/"
