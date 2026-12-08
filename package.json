@@ -1,6 +1,6 @@
 {
   "name": "flat-colors",
-  "version": "3.3.14",
+  "version": "3.3.15",
   "description": "Find the nearest flat color for a RGB/Hex input.",
   "main": "lib/index.js",
   "types": "lib/index.d.ts",
