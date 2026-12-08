@@ -2,7 +2,8 @@
 
 You can see below the API reference of this module.
 
-### `FlatColors(r, g, b)`
+### `FlatColors(r, g, b)` <sup><small><kbd>function</kbd></small></sup>
+
 Finds the nearest flat color for rgb and hex inputs.
 
 #### Params
@@ -13,7 +14,8 @@ Finds the nearest flat color for rgb and hex inputs.
 #### Return
 - **Array** An array containing the rgb values of the flat color which was found.
 
-### `toRgb(hex)`
+### `toRgb(hex)` <sup><small><kbd>function</kbd></small></sup>
+
 Converts a hex format color into rgb.
 
 #### Params
@@ -22,7 +24,8 @@ Converts a hex format color into rgb.
 #### Return
 - **Array|null** The rgb array or null.
 
-### `fromString(str)`
+### `fromString(str)` <sup><small><kbd>function</kbd></small></sup>
+
 Returns a flat color for a string input. The same string always gives the same color.
 
 #### Params
