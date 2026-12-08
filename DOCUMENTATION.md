@@ -22,3 +22,12 @@ Converts a hex format color into rgb.
 #### Return
 - **Array|null** The rgb array or null.
 
+### `fromString(str)`
+Returns a flat color for a string input. The same string always gives the same color.
+
+#### Params
+- **String** `str`: The input string (e.g. a username).
+
+#### Return
+- **Array** An array containing the rgb values of the flat color.
+

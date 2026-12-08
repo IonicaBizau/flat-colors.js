@@ -17,3 +17,7 @@ console.log(FlatColors("#f00"));
 // Random flat color
 console.log(FlatColors());
 // => [?, ?, ?]
+
+// Flat color for a string (always the same for the same string)
+console.log(FlatColors.fromString("Alice"));
+// => [?, ?, ?]
